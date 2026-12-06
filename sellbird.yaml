@@ -48,7 +48,8 @@ channels:
   email:
     enabled: true
     provider: "gmail"          # gmail (recommended) | microsoft | smtp | instantly
-    max_daily_sends: 50
+    max_daily_sends: 10
+    follow_ups: false
     require_approval: true      # native: review in Outbox; Instantly: sending held
     # link_domains: ["mainsite.com"]   # your own sites besides the sending
     #                                  # domain and booking link; on autopilot,
@@ -152,9 +153,11 @@ compliance:
 # markdown file. When set they replace the built-in shape (email 1 under 75
 # words, an observation and a question, no pitch). The send gate still holds
 # every email to 220 words and one link. skills/email_rules.md is gitignored.
-# writer:
-#   email_rules: "skills/email_rules.md"
-#   sequence_length: 3   # emails per sequence; no upper limit. Follow-ups stop on a reply, a booking or an opt-out.
+writer:
+  email_rules: "agency/email_rules.md"
+  require_tip: true
+  site_facts: false
+  sequence_length: 1   # emails per sequence; no upper limit. Follow-ups stop on a reply, a booking or an opt-out.
 
 # Texts through your own Twilio account (keys go in .env). Off by default.
 # Only to people with a stored yes, never in quiet hours. See docs/texting.md.

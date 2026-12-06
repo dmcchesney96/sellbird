@@ -109,6 +109,10 @@ Sellbird thinks through the Claude Code CLI on your Claude Pro or Max plan, or t
 
 How the loop, the budget and the isolation work: [How Sellbird works](docs/how-it-works.md).
 
+## Agency outreach workflow (this fork)
+
+Start with [the standalone agency runbook](agency/README.md), [business research](agency/research.md), [research handoff](agency/research-handoff.md) and [writing instructions](agency/email_rules.md). This fork is configured for agency writing rules. Draft-only pilot: do not connect live mail or start the heartbeat, approve sends, or schedule campaigns. The upstream quick start below is reference only until the pilot is tested and separately authorized.
+
 ## Quick start
 
 You need:
